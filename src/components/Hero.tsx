@@ -155,6 +155,15 @@ export function Hero() {
             </div>
           </div>
         </div>
+
+        {/* Visual Product Showcase Mockup */}
+        <div className="mt-14 overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/60 p-2 shadow-[0_24px_80px_rgba(56,189,248,0.14)] backdrop-blur-md">
+          <img
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/saas-hero.jpg`}
+            alt="Autonomous SaaS & AI Lead Pipeline Dashboard Preview"
+            className="h-auto w-full rounded-xl object-cover"
+          />
+        </div>
       </div>
     </section>
   );

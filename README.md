@@ -2,7 +2,7 @@
 
 A high-conversion, agency-grade web application and interactive showcase engineered for **$5,000–$10,000+ Full-Stack, AI, and Automation** engagements. Built with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, and **Vitest**, and packaged for both modern Node/Edge hosting and zero-config static deployment on **GitHub Pages**.
 
-**Live Demo:** [https://ironncoder.github.io/nextjs-saas-ai-showcase/](https://ironncoder.github.io/nextjs-saas-ai-showcase/)
+**Live Demo:** [https://berz-ai.github.io/nextjs-saas-ai-showcase/](https://berz-ai.github.io/nextjs-saas-ai-showcase/)
 
 ## Key Capabilities
 
